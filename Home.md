@@ -11,7 +11,7 @@ This wiki covers everything from basic mechanics to upgrade paths and hidden lor
 
 ## 🎮 Game Overview
 Idle Waters takes place around a large, tranquil fishing lake.
-The Salty Minnow tavern is your main hub for shops, upgrades, and community interaction.
+The Slippery Eel tavern is your main hub for shops, upgrades, and community interaction.
 
 There’s no main story, but the world contains light lore you can uncover by exploring and upgrading your fishing gear.
 
